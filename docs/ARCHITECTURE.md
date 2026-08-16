@@ -73,7 +73,7 @@ memory.** Any worker can pick up any run at any time; a crash loses at most one 
 
 | Concern | Choice | Rationale |
 |---|---|---|
-| Framework | Next.js 15 (App Router), React 19, TypeScript strict | RSC for fast first paint of run history; client islands for live streams |
+| Framework | Next.js 16 (App Router), React 19, TypeScript strict | RSC for fast first paint of run history; client islands for live streams |
 | Styling | Tailwind CSS + shadcn/ui (Radix primitives) | Accessible components; no bespoke design system cost |
 | Server state | TanStack Query | Cache + optimistic updates + retry semantics |
 | Client state | Zustand (small stores: run stream buffer, approval drawer) | Avoids Redux boilerplate |
