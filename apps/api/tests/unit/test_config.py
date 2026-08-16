@@ -3,7 +3,8 @@ from lifeos.core.config import Settings
 SECRET = "a-test-secret-value-of-sufficient-length"
 
 
-def test_defaults_are_local_and_non_production():
+def test_defaults_are_local_and_non_production(monkeypatch):
+    monkeypatch.delenv("LIFEOS_ENVIRONMENT", raising=False)
     settings = Settings(jwt_secret=SECRET)
     assert settings.environment == "local"
     assert not settings.is_production
